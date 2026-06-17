@@ -17,4 +17,4 @@ The habit info stored include:
 - Description
 - Frequency
 
-This program uses files to store habit habit information.
+This program uses files to store habit information.
