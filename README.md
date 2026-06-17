@@ -1,2 +1,16 @@
-# c-programming-projects
-This is a habit tracking app built using c++. Users can create, delete, update a habit as well as mark as complete and see which habits are to be completed. The habits can be categoried as daily, weekly, and monthly. This program uses files to store habit habit information.
+# Habit Tracking App C++
+This is a basic habit tracking app built using c++. Users can:
+- create habit
+- delete habit
+- update habit info
+- Mark habit as complete 
+- Check habits to be completed
+The habits can be categoried as:
+- daily
+- weekly
+- monthly.
+The habit info stored include:
+- Name
+- Description
+- Frequency
+This program uses files to store habit habit information.
