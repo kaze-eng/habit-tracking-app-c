@@ -18,3 +18,7 @@ The habit info stored include:
 - Frequency
 
 This program uses files to store habit information.
+- habit.txt : Stores habit info ( Name , Description, frequency)
+- daily_completed_habits.txt : store daily frequency habits completion ( Habit Name, time of completion)
+- weekly_completed_habits.txt : store weekly frequency habits completion ( Habit Name, time of completion)
+- monthly_completed_habits.txt:  store monthly frequency habits completion ( Habit Name, time of completion)
